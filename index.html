@@ -15,7 +15,7 @@
       referrerpolicy="no-referrer"
     />
     <link rel="stylesheet" href="estilo.css" />
-    <title>LJS Desarrollador Web</title>
+    <title>LJS Desarrollador FullStack</title>
   </head>
 
   <body>
@@ -42,7 +42,9 @@
                   <a href="#skills" onclick="seleccionar(this)">SKILLS</a>
                 </li>
                 <li>
-                  <a href="#portfolio" onclick="seleccionar(this)">PORTAFOLIO</a>
+                  <a href="#portfolio" onclick="seleccionar(this)"
+                    >PORTAFOLIO</a
+                  >
                 </li>
                 <li>
                   <a href="#contacto" onclick="seleccionar(this)">CONTACTO</a>
@@ -56,10 +58,17 @@
             </div>
 
             <div class="redes">
-              <a href="#"><i class="fa-brands fa-youtube"></i></a>
-              <a href="#"><i class="fa-brands fa-facebook"></i></a>
-              <a href="#"><i class="fa-brands fa-instagram-square"></i></a>
+              <a href="https://www.linkedin.com/in/levy-sanchez-r/" target="_blank" aria-label="LinkedIn">
+                <i class="fa-brands fa-linkedin"></i>
+              </a>
+              <a href="https://www.facebook.com/levyjovani?locale=es_LA" target="_blank" aria-label="Facebook">
+                <i class="fa-brands fa-facebook"></i>
+              </a>
+              <a href="https://www.instagram.com/levy_jov/" target="_blank" aria-label="Instagram">
+                <i class="fa-brands fa-instagram-square"></i>
+              </a>
             </div>
+
           </div>
         </header>
         <div class="presentacion">
@@ -67,8 +76,8 @@
           <h2>Soy <span>Levy Sánchez</span></h2>
           <h2>Desarrollador</h2>
           <h2>de</h2>
-          <h2>software</h2>
-          <p class="descripcion">Egreado como ingeniero en computación ...</p>
+          <h2>software FullStack</h2>
+          <p class="descripcion">Egresado como ingeniero en computación con más de 3 años de experiencia en desarrollo de software y aplicaciones en el sector financiero.</p>
           <a href="#portfolio">Ir a Portafolio</a>
         </div>
       </div>
@@ -77,7 +86,7 @@
     <!-- SECCION S O B R E M I -->
     <section id="sobremi">
       <div class="contenedor-foto">
-        <img src="img/fotopersonal.png" alt="" />
+        <img src="img/foto_prof.png" alt="" />
       </div>
       <div class="sobremi">
         <p class="titulo-seccion">Sobre Mi</p>
@@ -300,7 +309,7 @@
         </div>
       </div>
 
-        <!-- progreso5 -->
+      <!-- progreso5 -->
       <div class="skill">
         <div class="info">
           <p><span class="lista"> </span>PHP</p>
@@ -312,7 +321,7 @@
         </div>
       </div>
 
-              <!-- progreso6 -->
+      <!-- progreso6 -->
       <div class="skill">
         <div class="info">
           <p><span class="lista"> </span>Inglés</p>
@@ -341,7 +350,7 @@
           <div class="overlay"></div>
           <img src="img/proyecto3.jpg" alt="" />
           <div class="info">
-            <h4>Descripcion Proyecto</h4>
+            <!-- <h4>Descripcion Proyecto</h4> -->
             <p>Diseño Web</p>
           </div>
         </div>
@@ -359,28 +368,36 @@
           <div class="overlay"></div>
           <img src="img/proyecto4.jpg" alt="" />
           <div class="info">
-            <h4>Descripcion Proyecto</h4>
-            <p>Diseño Web</p>
+            <!-- <h4>Descripcion Proyecto</h4> -->
+            <p>Desarrollo Frontend</p>
           </div>
         </div>
-        <div class="proyecto">
+        <!-- <div class="proyecto">
           <div class="overlay"></div>
           <img src="img/proyecto5.jpg" alt="" />
           <div class="info">
             <h4>Descripcion Proyecto</h4>
-            <p>Diseño Web</p>
+            <p>Diseño de interfaces</p>
+          </div>
+        </div> -->
+        <div class="proyecto">
+          <div class="overlay"></div>
+          <img src="img/genaibb.png" alt="" />
+          <div class="info">
+            <!-- <h4>Descripcion Proyecto</h4> -->
+            <p>IA GENERATIVA</p>
           </div>
         </div>
         <div class="proyecto">
           <div class="overlay"></div>
-          <img src="img/proyecto6.jpg" alt="" />
+          <img src="img/sql.png" alt="" />
           <div class="info">
-            <h4>Descripcion Proyecto</h4>
-            <p>Diseño Web</p>
+            <!-- <h4>Descripcion Proyecto</h4> -->
+            <p>Bases de Datos</p>
           </div>
         </div>
       </div>
-      <div class="fila">
+      <!-- <div class="fila">
         <div class="proyecto">
           <div class="overlay"></div>
           <img src="img/proyecto7.jpg" alt="" />
@@ -399,13 +416,13 @@
         </div>
         <div class="proyecto">
           <div class="overlay"></div>
-          <img src="img/proyecto9.jpg" alt="" />
+          <img src="img/genaibb.png" alt="" />
           <div class="info">
-            <h4>Descripcion Proyecto</h4>
-            <p>Diseño Web</p>
-          </div>
+            <!-- <h4>Descripcion Proyecto</h4> -->
+      <!-- <p>IA GENERATIVA</p> -->
+      <!-- </div>
         </div>
-      </div>
+      </div> -->
     </section>
 
     <!-- SECCTION C O N T A C T O -->
@@ -475,8 +492,12 @@
 
     <!-- SECCION FOOTER -->
     <footer>
-      <p>Todos los derechos reservados - 2023</p>
+      <p>Todos los derechos reservados - <span id="year"></span></p>
     </footer>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
 
     <script src="script.js"></script>
   </body>
